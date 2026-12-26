@@ -1,0 +1,28 @@
+{
+  "file": "sample.csv",
+  "rows": 5,
+  "columns": 3,
+  "duplicate_rows": 1,
+  "column_checks": {
+    "id": {
+      "dtype": "int64",
+      "null_count": 0,
+      "null_ratio": 0.0,
+      "status": "OK",
+      "outlier_count": 0
+    },
+    "name": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_ratio": 0.0,
+      "status": "OK"
+    },
+    "marks": {
+      "dtype": "float64",
+      "null_count": 1,
+      "null_ratio": 0.2,
+      "status": "WARNING",
+      "outlier_count": 1
+    }
+  }
+}
